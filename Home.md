@@ -1,15 +1,17 @@
-Welcome to the Pinspace wiki!
+# Welcome to the Pinspace wiki!
 
-to run in dev:
-clone repo
-from root: `pipenv shell`
-in shell: 'flask run`
+### to run in dev:
+1. clone repo
+1. from root: `pipenv shell`
+1. in shell: 'flask run`
 
-in another terminal:
+### in another terminal:
  /frontend ->
+```shell
 `npm run build`
 `<C-c>`
 `npm run dev`
+```
 
 to reset the db:
 delete instance and migration folders
